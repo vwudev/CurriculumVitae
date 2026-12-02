@@ -2,149 +2,94 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nguyễn Quốc Anh Vũ — Junior Web Developer</title>
-<meta name="description" content="CV của Nguyễn Quốc Anh Vũ — Junior Web Developer (Frontend): HTML, CSS, JavaScript, Bootstrap, PHP MVC, ASP.NET MVC.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d18">
+<title>Nguyễn Quốc Anh Vũ — Web Developer Portfolio</title>
+<meta name="description" content="Portfolio của Nguyễn Quốc Anh Vũ — Junior Web Developer (Frontend). Các dự án cá nhân, kỹ năng và thông tin học vấn.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Bỏ qua tới nội dung chính</a>
+<nav class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> vwu.dev</a>
+  <div class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a></div>
+  <a class="nav-contact" href="mailto:nguyenquocanhvu.work@gmail.com"><i class="bi bi-envelope"></i> Contact</a>
+</nav>
 
-<div class="page">
-
-    <header class="top">
-        <img src="user.jpg" alt="Ảnh Nguyễn Quốc Anh Vũ" class="avatar" width="96" height="128">
-        <div class="top-text">
-            <h1>Nguyễn Quốc Anh Vũ</h1>
-            <p class="role">Junior Web Developer (Frontend) · Định hướng Full-Stack</p>
-            <ul class="contact">
-                <li><span>Điện thoại</span><a href="tel:0878083973">0878.083.973</a></li>
-                <li><span>Email</span><a href="mailto:nguyenquocanhvu.work@gmail.com">nguyenquocanhvu.work@gmail.com</a></li>
-                <li><span>GitHub</span><a href="https://github.com/vwudev" target="_blank" rel="noopener">github.com/vwudev</a></li>
-                <li><span>Địa chỉ</span>Ấp Xuân Tâm 6, Xã Xuân Hòa, Thành phố Đồng Nai</li>
-            </ul>
+<header class="hero" id="home">
+  <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+  <div class="container hero-inner">
+    <div class="editor-window hero-editor">
+      <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>profile.ts — portfolio</span><span class="window-status"><i></i> online</span></div>
+      <div class="hero-code">
+        <div class="code-lines" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span></div>
+        <div class="code-content"><p class="code-comment">// Hello, world! Welcome to my portfolio.</p><p><span class="syntax-purple">const</span> <span class="syntax-blue">developer</span> = {</p>
+          <p class="indent"><span class="syntax-cyan">name</span>: <span class="syntax-green">"Nguyễn Quốc Anh Vũ"</span>,</p>
+          <p class="indent"><span class="syntax-cyan">role</span>: <span class="syntax-green">"Junior Web Developer"</span>,</p>
+          <p class="indent"><span class="syntax-cyan">focus</span>: <span class="syntax-green">"Frontend Development"</span>,</p>
+          <p class="indent"><span class="syntax-cyan">mindset</span>: <span class="syntax-green">"Always learning & building"</span></p><p>};</p>
         </div>
-        <div class="top-actions">
-            <a class="btn" href="CV_Web_Developer_Nguyen_Quoc_Anh_Vu.pdf" download>Tải CV (PDF)</a>
-            <button class="btn btn-ghost" id="themeToggle" type="button" aria-label="Đổi giao diện sáng / tối">Sáng / Tối</button>
-        </div>
-    </header>
+      </div>
+    </div>
+    <div class="hero-profile">
+      <div class="avatar-wrap"><img src="user.jpg" alt="Ảnh Nguyễn Quốc Anh Vũ" class="avatar" width="132" height="176"><span class="avatar-indicator" title="Available"></span></div>
+      <div class="eyebrow"><span></span> PERSONAL PORTFOLIO / 2026</div>
+      <h1>Nguyễn Quốc<br><span>Anh Vũ.</span></h1>
+      <p class="hero-role">Junior Web Developer <b>(Frontend)</b></p>
+      <p class="hero-desc">Kỹ sư Công nghệ thông tin – Ứng dụng phần mềm, định hướng phát triển Frontend và từng bước mở rộng năng lực Full-Stack.</p>
+      <div class="hero-actions"><a class="btn-main" href="#projects">Khám phá dự án <i class="bi bi-arrow-down-right"></i></a><a class="btn-ghost" href="CV_Web_Developer_Nguyen_Quoc_Anh_Vu.pdf" download><i class="bi bi-file-earmark-pdf"></i> Tải CV PDF</a></div>
+      <div class="hero-social"><a href="https://github.com/vwudev" target="_blank" rel="noopener"><i class="bi bi-github"></i> github.com/vwudev</a><span>•</span><a href="mailto:nguyenquocanhvu.work@gmail.com">Email</a></div>
+    </div>
+  </div>
+  <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 05</span></div>
+</header>
 
-    <main id="main">
+<main class="container main-content">
+  <section class="section-block" id="about">
+    <div class="section-heading"><div><span class="section-index">01 / INTRODUCTION</span><h2>About <em>me</em></h2></div><span class="heading-code">// who_am_i</span></div>
+    <div class="about-card"><span class="terminal-prompt">vwu@portfolio:~$ cat about.txt</span><p>Kỹ sư Công nghệ thông tin – Ứng dụng phần mềm (tốt nghiệp 03/2026), định hướng Frontend Developer. Nắm vững HTML, CSS, JavaScript, Bootstrap và phát triển web theo mô hình MVC (PHP, ASP.NET). Mong muốn làm việc trong môi trường có người hướng dẫn để phát triển thành Full-Stack Developer.</p></div>
+  </section>
 
-        <section id="objective">
-            <h2>Mục tiêu nghề nghiệp</h2>
-            <p>Tốt nghiệp Kỹ sư Công nghệ thông tin – Ứng dụng phần mềm (03/2026), định hướng Frontend Developer. Có nền tảng HTML, CSS, JavaScript, Bootstrap và phát triển web theo mô hình MVC (PHP, ASP.NET); đã tự thực hiện và triển khai nhiều sản phẩm web lên GitHub Pages. Mong muốn làm việc trong môi trường có người hướng dẫn để nâng cao kỹ năng thực tế và phát triển thành Full-Stack Developer.</p>
-        </section>
+  <section class="section-block" id="skills">
+    <div class="section-heading"><div><span class="section-index">02 / TECH STACK</span><h2>Technical <em>skills</em></h2></div><span class="heading-code">// tools_i_use</span></div>
+    <div class="skills-grid">
+      <article class="skill-card"><div class="skill-icon orange"><i class="bi bi-code-slash"></i></div><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript</p><p>Bootstrap 5 · jQuery</p><small>Responsive UI development</small></article>
+      <article class="skill-card"><div class="skill-icon green"><i class="bi bi-diagram-3"></i></div><h3>Backend &amp; Database</h3><p>PHP MVC · ASP.NET MVC</p><p>Java Web · MySQL</p><small>MVC architecture &amp; CRUD</small></article>
+      <article class="skill-card"><div class="skill-icon blue"><i class="bi bi-terminal"></i></div><h3>Tools</h3><p>Git · GitHub · GitHub Pages</p><p>Visual Studio Code</p><small>Version control &amp; deployment</small></article>
+      <article class="skill-card"><div class="skill-icon purple"><i class="bi bi-translate"></i></div><h3>Language</h3><p>English</p><small>Đọc hiểu tài liệu kỹ thuật</small></article>
+    </div>
+  </section>
 
-        <section id="skills">
-            <h2>Kỹ năng</h2>
-            <dl class="rows">
-                <dt>Frontend</dt>
-                <dd>HTML5, CSS3, JavaScript, Bootstrap 5, jQuery; làm quen Angular (chuyên đề); thiết kế giao diện responsive.</dd>
-                <dt>Backend &amp; dữ liệu</dt>
-                <dd>PHP MVC + MySQL, ASP.NET MVC, Java Web; thao tác CRUD, giỏ hàng, SQL cơ bản.</dd>
-                <dt>Công cụ</dt>
-                <dd>Git, GitHub, GitHub Pages, Visual Studio Code, Photoshop (cơ bản); dùng AI hỗ trợ tra cứu, gỡ lỗi.</dd>
-                <dt>Nghiệp vụ</dt>
-                <dd>Kiểm thử phần mềm, quản lý dự án phần mềm, phân tích thiết kế hướng đối tượng (từ chương trình học).</dd>
-                <dt>Ngoại ngữ</dt>
-                <dd>Tiếng Anh: học phần 7.1 và 7.7; đang luyện đọc tài liệu kỹ thuật bằng tiếng Anh.</dd>
-            </dl>
-        </section>
+  <section class="section-block" id="projects">
+    <div class="section-heading"><div><span class="section-index">03 / SELECTED WORKS</span><h2>Featured <em>projects</em></h2></div><span class="heading-code">// my_projects (5)</span></div>
+    <p class="section-intro">Một số sản phẩm cá nhân trong quá trình học tập và thực hành phát triển phần mềm.</p>
+    <div class="project-grid" id="projectGrid"></div>
+  </section>
 
-        <section id="projects">
-            <h2>Dự án cá nhân</h2>
-            <div class="projects">
+  <section class="section-block" id="experience">
+    <div class="section-heading"><div><span class="section-index">04 / EXPERIENCE</span><h2>Work <em>experience</em></h2></div><span class="heading-code">// career_log</span></div>
+    <div class="timeline">
+      <article class="timeline-item"><time>09/2026 — 10/2026</time><div><h3>Nhân viên sản xuất <span>· Nidec Instruments</span></h3><p>Làm việc theo quy trình và tiêu chuẩn chất lượng, hoàn thành nhiệm vụ được phân công.</p></div></article>
+      <article class="timeline-item"><time>04/2026 — 05/2026</time><div><h3>Nhân viên sản xuất <span>· Dona Standard</span></h3><p>Làm việc theo ca, tuân thủ hướng dẫn và phối hợp với đồng nghiệp.</p></div></article>
+      <article class="timeline-item"><time>09/2025 — 11/2025</time><div><h3>Thực tập sinh SEO <span>· WIFIM JSC</span></h3><p>Nghiên cứu từ khóa, tối ưu nội dung và cấu trúc website.</p></div></article>
+    </div>
+  </section>
 
-                <article class="project">
-                    <h3>GameShop</h3>
-                    <p class="tech">PHP MVC · MySQL</p>
-                    <p>Website bán game, tích hợp giỏ hàng.</p>
-                    <p class="note">Chạy cục bộ qua PHP server · có thể demo khi phỏng vấn.</p>
-                    <!-- Khi đã đẩy lên GitHub, thêm: <a href="LINK_REPO" target="_blank" rel="noopener">Mã nguồn và bản demo tải về</a> -->
-                </article>
+  <section class="section-block" id="education">
+    <div class="section-heading"><div><span class="section-index">05 / EDUCATION</span><h2>Education &amp; <em>activities</em></h2></div><span class="heading-code">// academic_record</span></div>
+    <div class="education-card"><div class="edu-icon"><i class="bi bi-mortarboard"></i></div><div><time>2,5 năm — 03/2026</time><h3>Cao đẳng Kỹ Nghệ 2 (HVCT)</h3><p>Kỹ sư CNTT – Ứng dụng phần mềm</p><div class="edu-tags"><span>Tốt nghiệp loại Khá</span><span>Điểm rèn luyện 85–92/100</span></div></div></div>
+    <div class="grade-panel"><h3><i class="bi bi-award"></i> Học phần tiêu biểu</h3><div id="grades" class="grade-list"></div></div>
+    <div class="activity-card"><i class="bi bi-people"></i><div><span class="activity-label">ACTIVITY · 2,5 NĂM</span><h3>Lớp trưởng</h3><p>Điều phối hoạt động lớp, truyền đạt thông tin giữa giảng viên và sinh viên, hỗ trợ xử lý vấn đề phát sinh.</p></div></div>
+  </section>
 
-                <article class="project">
-                    <h3>Quản lý người chơi</h3>
-                    <p class="tech">PHP MVC · MySQL</p>
-                    <p>Thao tác CRUD và bảng xếp hạng.</p>
-                    <p class="note">Chạy cục bộ qua PHP server · có thể demo khi phỏng vấn.</p>
-                    <!-- Khi đã đẩy lên GitHub, thêm: <a href="LINK_REPO" target="_blank" rel="noopener">Mã nguồn và bản demo tải về</a> -->
-                </article>
-
-                <article class="project">
-                    <h3>Image Converter</h3>
-                    <p class="tech">HTML · CSS · JavaScript</p>
-                    <p>Công cụ chuyển đổi ảnh JPG, PNG, WEBP.</p>
-                    <a href="https://vwudev.github.io/converter/" target="_blank" rel="noopener">Xem dự án</a>
-                </article>
-
-                <article class="project">
-                    <h3>JN&amp;T Restaurant</h3>
-                    <p class="tech">HTML · CSS · Bootstrap</p>
-                    <p>Giao diện menu và quét QR đặt bàn.</p>
-                    <a href="https://vwudev.github.io/restaurant/" target="_blank" rel="noopener">Xem dự án</a>
-                </article>
-
-                <article class="project">
-                    <h3>Solar Galaxy</h3>
-                    <p class="tech">HTML · CSS · JavaScript</p>
-                    <p>Mô phỏng trực quan hệ mặt trời.</p>
-                    <a href="https://vwudev.github.io/solar_galaxy/" target="_blank" rel="noopener">Xem dự án</a>
-                </article>
-
-                <article class="project">
-                    <h3>CV Online</h3>
-                    <p class="tech">HTML · CSS · JavaScript</p>
-                    <p>Trang CV cá nhân này, triển khai bằng GitHub Pages.</p>
-                    <a href="https://github.com/vwudev/CurriculumVitae" target="_blank" rel="noopener">Xem mã nguồn</a>
-                </article>
-
-            </div>
-        </section>
-
-        <section id="education">
-            <h2>Học vấn</h2>
-            <div class="entry">
-                <div class="entry-head"><h3>Kỹ sư Công nghệ thông tin – Ứng dụng phần mềm · Cao Đẳng Kỹ Nghệ 2 (HVCT)</h3><span>2,5 năm – 03/2026</span></div>
-                <p class="muted">Xếp loại tốt nghiệp: Khá.</p>
-                <p>Học phần nổi bật: Thực tập tốt nghiệp (9.1), Chuyên đề Web 1 – Bootstrap, jQuery (8.7), Thiết kế Website HTML/CSS/JavaScript (8.5), Quản lý dự án phần mềm (8.5), Lập trình Web PHP và MySQL (8.3), Lập trình di động (8.0), Lập trình Web với Java (8.0), Chuyên đề Web 2 – Angular (7.9), Lập trình Web ASP.NET MVC (7.6).</p>
-            </div>
-        </section>
-
-        <section id="experience">
-            <h2>Kinh nghiệm làm việc</h2>
-            <div class="entry">
-                <div class="entry-head"><h3>Nhân viên sản xuất · Nidec Instruments</h3><span>09/2026 – 10/2026</span></div>
-                <p>Làm việc theo quy trình và tiêu chuẩn chất lượng, thực hiện nhiệm vụ được phân công.</p>
-            </div>
-            <div class="entry">
-                <div class="entry-head"><h3>Nhân viên sản xuất · Dona Standard</h3><span>04/2026 – 05/2026</span></div>
-                <p>Làm việc theo ca, tuân thủ hướng dẫn và phối hợp với đồng nghiệp.</p>
-            </div>
-            <div class="entry">
-                <div class="entry-head"><h3>Thực tập sinh SEO · WIFIM JSC</h3><span>09/2025 – 11/2025</span></div>
-                <p>Làm quen nghiên cứu từ khóa, tối ưu nội dung và cấu trúc website.</p>
-            </div>
-        </section>
-
-        <section id="activities">
-            <h2>Hoạt động và thành tích</h2>
-            <div class="entry">
-                <div class="entry-head"><h3>Lớp trưởng</h3><span>2,5 năm</span></div>
-                <p>Điều phối hoạt động lớp, truyền đạt thông tin giữa giảng viên và sinh viên, hỗ trợ xử lý vấn đề phát sinh.</p>
-            </div>
-            <p>Điểm rèn luyện các học kỳ: 85 – 92/100 (Tốt, Xuất sắc).</p>
-        </section>
-
-    </main>
-
-</div>
-
+  <section class="contact-banner"><div><span class="section-index">HAVE A PROJECT IN MIND?</span><h2>Let's build something <em>useful.</em></h2><p>Sẵn sàng học hỏi, thực hành và phát triển trong môi trường chuyên nghiệp.</p></div><a href="mailto:nguyenquocanhvu.work@gmail.com" class="btn-main">Liên hệ với tôi <i class="bi bi-arrow-up-right"></i></a></section>
+</main>
+<footer><div class="container footer-inner"><span><b>vwu.dev</b> — Built with HTML, CSS &amp; JavaScript</span><span>© <span id="year">2026</span> Nguyễn Quốc Anh Vũ · <a href="https://github.com/vwudev/CurriculumVitae" target="_blank" rel="noopener">Source code <i class="bi bi-box-arrow-up-right"></i></a></span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="js/script.js"></script>
 </body>
 </html>
